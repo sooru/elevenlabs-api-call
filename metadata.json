@@ -1,0 +1,5 @@
+{
+  "name": "AI Voice Generator (ElevenLabs)",
+  "description": "A web application that utilizes the ElevenLabs API to generate high-quality, AI-powered text-to-speech audio. Users can select from various voices, adjust stability and clarity settings, and input custom text to create audio files.",
+  "requestFramePermissions": []
+}
